@@ -8,7 +8,7 @@
     --transition: 0.25s ease;
 }
 
-/* Light theme — blue → purple → white gradient */
+/* Light theme */
 [data-theme="light"] {
     --bg: linear-gradient(135deg, #93c5fd 0%, #c4b5fd 35%, #e9d5ff 60%, #f0f0f5 100%);
     --bg-card: rgba(255, 255, 255, 0.72);
