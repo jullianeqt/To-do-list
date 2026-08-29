@@ -2,7 +2,7 @@
 let tasks = JSON.parse(localStorage.getItem('tasks') || '[]');
 let currentFilter = 'all';
 
-// Preset emojis for the emoji picker
+// Preset emojis 
 const EMOJIS = [
     '📌', '📝', '💼', '💻', '🚀', '🎯',
     '🔥', '⭐', '📚', '💡', '🛒', '🏋️',
